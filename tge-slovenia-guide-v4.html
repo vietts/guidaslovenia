@@ -1,0 +1,3321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Grand Escape — Italy/Slovenia Participant Guide 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Unbounded:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/geist@1.2.0/dist/fonts/geist-sans/style.min.css" rel="stylesheet">
+<style>
+  :root {
+    --rust: #B5541A;
+    --rust-light: #D4722E;
+    --sage: #6B7B5E;
+    --sage-light: #8A9E78;
+    --cream: #F5F0E8;
+    --cream-dark: #E8E0D0;
+    --charcoal: #2A2A28;
+    --warm-black: #1A1917;
+    --khaki: #B8A88A;
+    --deep-wine: #6B2D3E;
+    --forest: #2D4A3E;
+    --sand: #D4C5A9;
+    --stone: #9B9285;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: var(--cream);
+    color: var(--charcoal);
+    font-family: 'Geist', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-weight: 400;
+    font-size: 17px; /* Base size for better readability */
+    line-height: 1.75;
+    overflow-x: hidden;
+  }
+
+  /* ======================== SVG ICONS ======================== */
+  .icon {
+    width: 28px;
+    height: 28px;
+    stroke: currentColor;
+    stroke-width: 1.5;
+    flex-shrink: 0;
+  }
+
+  .icon-lg {
+    width: 40px;
+    height: 40px;
+    stroke: currentColor;
+    stroke-width: 1.5;
+    flex-shrink: 0;
+  }
+
+  .info-card-icon .icon {
+    width: 32px;
+    height: 32px;
+    color: var(--rust-light);
+  }
+
+  .emergency-icon .icon-lg {
+    width: 48px;
+    height: 48px;
+    color: var(--cream);
+  }
+
+  .festival-icon .icon-lg {
+    width: 48px;
+    height: 48px;
+    color: var(--rust-light);
+  }
+
+  .hostel-icon .icon-lg {
+    width: 48px;
+    height: 48px;
+    color: var(--cream);
+  }
+
+  /* GRAIN OVERLAY */
+  body::after {
+    content: '';
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+    pointer-events: none;
+    z-index: 9999;
+  }
+
+  /* ======================== HERO ======================== */
+  .hero {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 4rem 3rem;
+    background: var(--warm-black);
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(ellipse at 20% 80%, rgba(107,43,62,0.4) 0%, transparent 60%),
+      radial-gradient(ellipse at 80% 20%, rgba(45,74,62,0.5) 0%, transparent 60%),
+      radial-gradient(ellipse at 50% 50%, rgba(181,84,26,0.15) 0%, transparent 70%);
+  }
+
+  .hero-topo {
+    position: absolute;
+    inset: 0;
+    opacity: 0.06;
+    background-image: url("data:image/svg+xml,%3Csvg width='400' height='400' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 200 Q100 150 200 200 T400 200' fill='none' stroke='%23F5F0E8' stroke-width='1'/%3E%3Cpath d='M0 220 Q100 170 200 220 T400 220' fill='none' stroke='%23F5F0E8' stroke-width='0.8'/%3E%3Cpath d='M0 240 Q100 190 200 240 T400 240' fill='none' stroke='%23F5F0E8' stroke-width='0.6'/%3E%3Cpath d='M0 180 Q100 130 200 180 T400 180' fill='none' stroke='%23F5F0E8' stroke-width='1'/%3E%3Cpath d='M0 160 Q100 110 200 160 T400 160' fill='none' stroke='%23F5F0E8' stroke-width='0.8'/%3E%3Cpath d='M0 140 Q100 90 200 140 T400 140' fill='none' stroke='%23F5F0E8' stroke-width='0.6'/%3E%3Cpath d='M0 260 Q120 210 200 260 T400 260' fill='none' stroke='%23F5F0E8' stroke-width='0.5'/%3E%3Cpath d='M0 120 Q80 70 200 120 T400 120' fill='none' stroke='%23F5F0E8' stroke-width='0.5'/%3E%3C/svg%3E");
+    background-size: 400px 400px;
+  }
+
+  .hero-content { position: relative; z-index: 2; }
+
+  .hero-logo {
+    width: auto;
+    height: clamp(80px, 20vw, 140px);
+    max-width: 90%;
+    margin-bottom: 1.5rem;
+    opacity: 0;
+    animation: fadeUp 0.8s ease 0.3s forwards;
+    filter: brightness(0) invert(1); /* Makes logo white */
+  }
+
+  .hero-edition {
+    font-family: 'Unbounded', sans-serif;
+    font-size: clamp(1.2rem, 3vw, 1.8rem);
+    font-weight: 500;
+    line-height: 1.4;
+    color: var(--cream);
+    letter-spacing: 0.02em;
+    margin-bottom: 1rem;
+    opacity: 0;
+    animation: fadeUp 0.8s ease 0.5s forwards;
+  }
+
+  .hero-edition em {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-weight: 400;
+    color: var(--rust-light);
+    display: block;
+    font-size: 1.1em;
+    margin-bottom: 0.3em;
+  }
+
+  .hero-edition span {
+    display: block;
+    font-weight: 400;
+    color: var(--khaki);
+    font-size: 0.85em;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+
+  .hero-label {
+    font-family: 'Geist', sans-serif;
+    font-weight: 500;
+    font-size: 0.75rem;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    color: var(--rust-light);
+    margin-bottom: 1.5rem;
+    opacity: 0;
+    animation: fadeUp 0.8s ease 0.3s forwards;
+  }
+
+  .hero-title {
+    font-family: 'Unbounded', sans-serif;
+    font-size: clamp(2.5rem, 10vw, 7rem);
+    font-weight: 700;
+    line-height: 1;
+    color: var(--cream);
+    letter-spacing: -0.03em;
+    margin-bottom: 1rem;
+    opacity: 0;
+    animation: fadeUp 0.8s ease 0.5s forwards;
+  }
+
+  .hero-title em {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-weight: 400;
+    color: var(--rust-light);
+    font-size: 0.6em;
+    display: block;
+    margin-top: 0.2em;
+    letter-spacing: 0.02em;
+  }
+
+  .hero-subtitle {
+    font-family: 'Geist', sans-serif;
+    font-size: 1.1rem;
+    color: var(--khaki);
+    max-width: 480px;
+    margin-top: 1.5rem;
+    line-height: 1.7;
+    opacity: 0;
+    animation: fadeUp 0.8s ease 0.7s forwards;
+  }
+
+  .hero-meta {
+    display: flex;
+    gap: 2.5rem;
+    margin-top: 3rem;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(245,240,232,0.1);
+    opacity: 0;
+    animation: fadeUp 0.8s ease 0.9s forwards;
+  }
+
+  .hero-meta-item {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .hero-meta-label {
+    font-size: 0.65rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--stone);
+    margin-bottom: 0.3rem;
+  }
+
+  .hero-meta-value {
+    font-family: 'Unbounded', sans-serif;
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: var(--cream);
+    letter-spacing: -0.01em;
+  }
+
+  /* COMPASS DECORATION */
+  .compass {
+    position: absolute;
+    top: 3rem;
+    right: 3rem;
+    width: 80px;
+    height: 80px;
+    opacity: 0.15;
+    z-index: 2;
+    animation: slowSpin 60s linear infinite;
+  }
+
+  @keyframes slowSpin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+
+  /* ======================== NAV BAR ======================== */
+  .toc-wrapper {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--warm-black);
+    border-bottom: 1px solid rgba(245,240,232,0.08);
+  }
+
+  .toc {
+    padding: 0 3rem;
+    display: flex;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    scroll-behavior: smooth;
+  }
+  .toc::-webkit-scrollbar { display: none; }
+
+  /* Scroll indicators for mobile */
+  .toc-wrapper::before,
+  .toc-wrapper::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 40px;
+    pointer-events: none;
+    z-index: 10;
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+
+  .toc-wrapper::before {
+    left: 0;
+    background: linear-gradient(90deg, var(--warm-black) 0%, transparent 100%);
+  }
+
+  .toc-wrapper::after {
+    right: 0;
+    background: linear-gradient(-90deg, var(--warm-black) 0%, transparent 100%);
+  }
+
+  .toc-wrapper.show-right::after { opacity: 1; }
+  .toc-wrapper.show-left::before { opacity: 1; }
+
+  .toc a {
+    font-family: 'Geist', sans-serif;
+    font-size: 0.7rem;
+    font-weight: 500;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--stone);
+    text-decoration: none;
+    padding: 1.1rem 1.2rem;
+    white-space: nowrap;
+    transition: color 0.3s;
+    position: relative;
+  }
+
+  .toc a::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 1.2rem;
+    right: 1.2rem;
+    height: 2px;
+    background: var(--rust);
+    transform: scaleX(0);
+    transition: transform 0.3s;
+  }
+
+  .toc a:hover { color: var(--cream); }
+  .toc a:hover::after { transform: scaleX(1); }
+
+  /* ======================== SECTIONS ======================== */
+  .section {
+    padding: 6rem 3rem;
+    position: relative;
+  }
+
+  .section-dark {
+    background: var(--warm-black);
+    color: var(--cream);
+  }
+
+  .section-sage {
+    background: var(--forest);
+    color: var(--cream);
+  }
+
+  .section-rust {
+    background: var(--rust);
+    color: var(--cream);
+  }
+
+  .section-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .section-label {
+    font-family: 'Geist', sans-serif;
+    font-weight: 500;
+    font-size: 0.65rem;
+    letter-spacing: 0.4em;
+    text-transform: uppercase;
+    color: var(--rust);
+    margin-bottom: 1rem;
+  }
+
+  .section-dark .section-label { color: var(--rust-light); }
+  .section-sage .section-label { color: var(--sand); }
+  .section-rust .section-label { color: rgba(255,255,255,0.6); }
+
+  .section-title {
+    font-family: 'Unbounded', sans-serif;
+    font-size: clamp(1.8rem, 4.5vw, 3.2rem);
+    font-weight: 600;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    margin-bottom: 2rem;
+  }
+
+  .section-text {
+    font-size: 1.05rem;
+    line-height: 1.85;
+    max-width: 720px;
+    color: var(--charcoal);
+    opacity: 0.9;
+  }
+
+  .section-dark .section-text { color: var(--khaki); }
+  .section-sage .section-text { color: rgba(245,240,232,0.75); }
+  .section-rust .section-text { color: rgba(255,255,255,0.85); }
+
+  /* ======================== TWO COLUMN ======================== */
+  .two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: start;
+  }
+
+  /* ======================== ROUTE HIGHLIGHTS ======================== */
+  .route-timeline {
+    position: relative;
+    padding-left: 3rem;
+  }
+
+  .route-timeline::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: linear-gradient(to bottom, var(--rust), var(--sage), var(--forest));
+  }
+
+  .route-stop {
+    position: relative;
+    margin-bottom: 3rem;
+    padding-bottom: 3rem;
+    border-bottom: 1px solid rgba(42,42,40,0.08);
+  }
+
+  .route-stop:last-child { border-bottom: none; margin-bottom: 0; }
+
+  .route-stop::before {
+    content: '';
+    position: absolute;
+    left: -3rem;
+    top: 0.5rem;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--rust);
+    transform: translateX(-5px);
+    box-shadow: 0 0 0 4px var(--cream);
+  }
+
+  .route-km {
+    font-family: 'Unbounded', sans-serif;
+    font-size: 0.85rem;
+    letter-spacing: 0.15em;
+    color: var(--stone);
+    margin-bottom: 0.3rem;
+  }
+
+  .route-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    color: var(--charcoal);
+  }
+
+  .route-desc {
+    font-size: 1rem;
+    color: var(--stone);
+    line-height: 1.75;
+  }
+
+  /* ======================== STATS GRID ======================== */
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 1.5rem;
+    margin-top: 3rem;
+  }
+
+  .stat-card {
+    background: rgba(245,240,232,0.05);
+    border: 1px solid rgba(245,240,232,0.1);
+    padding: 1.5rem;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .stat-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(90deg, var(--rust), var(--sage));
+  }
+
+  .stat-number {
+    font-family: 'Unbounded', sans-serif;
+    font-size: clamp(1.8rem, 5vw, 2.5rem);
+    font-weight: 700;
+    line-height: 1;
+    color: var(--cream);
+    margin-bottom: 0.3rem;
+    letter-spacing: -0.02em;
+  }
+
+  .stat-unit {
+    font-size: 0.65rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--stone);
+  }
+
+  .stat-label {
+    font-size: 0.8rem;
+    color: var(--khaki);
+    margin-top: 0.5rem;
+  }
+
+  /* ======================== ELEVATION PROFILE ======================== */
+  .elevation-container {
+    margin-top: 3rem;
+    background: var(--warm-black);
+    padding: 2.5rem;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .elevation-container::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at 30% 100%, rgba(107,123,94,0.15) 0%, transparent 60%);
+  }
+
+  .elevation-svg {
+    width: 100%;
+    height: 200px;
+    position: relative;
+    z-index: 2;
+  }
+
+  .elevation-labels {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 1rem;
+    position: relative;
+    z-index: 2;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .elevation-label {
+    font-size: 0.65rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--stone);
+    white-space: nowrap;
+  }
+
+  /* ======================== RWGPS EMBED ======================== */
+  .rwgps-section {
+    margin-top: 3rem;
+    position: relative;
+  }
+
+  .rwgps-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 1.5rem;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
+  .rwgps-title {
+    font-family: 'Unbounded', sans-serif;
+    font-size: 1.3rem;
+    letter-spacing: 0.08em;
+    color: var(--cream);
+  }
+
+  .rwgps-badge {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.65rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--stone);
+  }
+
+  .rwgps-badge svg {
+    width: 20px;
+    height: 20px;
+    opacity: 0.7;
+  }
+
+  .rwgps-embed-container {
+    position: relative;
+    background: rgba(0,0,0,0.3);
+    border: 1px solid rgba(245,240,232,0.1);
+    border-radius: 4px;
+    overflow: hidden;
+  }
+
+  .rwgps-embed-container iframe {
+    display: block;
+    width: 100%;
+    height: 400px;
+    border: none;
+  }
+
+  .rwgps-actions {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1rem;
+    flex-wrap: wrap;
+  }
+
+  .rwgps-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.8rem 1.5rem;
+    font-family: 'Geist', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: var(--cream);
+    background: var(--rust);
+    border: none;
+    transition: background 0.3s, transform 0.2s;
+    cursor: pointer;
+  }
+
+  .rwgps-btn:hover {
+    background: var(--rust-light);
+    transform: translateY(-1px);
+  }
+
+  .rwgps-btn-secondary {
+    background: transparent;
+    border: 1px solid rgba(245,240,232,0.2);
+  }
+
+  .rwgps-btn-secondary:hover {
+    background: rgba(245,240,232,0.05);
+    border-color: rgba(245,240,232,0.3);
+  }
+
+  .rwgps-btn svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  /* ======================== CHECKLIST ======================== */
+  .checklist-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 2.5rem;
+    margin-top: 2rem;
+  }
+
+  .checklist-group h3 {
+    font-family: 'Unbounded', sans-serif;
+    font-size: 1.3rem;
+    letter-spacing: 0.08em;
+    margin-bottom: 1.2rem;
+    padding-bottom: 0.8rem;
+    border-bottom: 2px solid var(--rust);
+    color: var(--charcoal);
+  }
+
+  .checklist-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.8rem;
+    padding: 0.7rem 0;
+    font-size: 1rem;
+    color: var(--charcoal);
+    opacity: 0.85;
+  }
+
+  .checklist-box {
+    flex-shrink: 0;
+    width: 18px;
+    height: 18px;
+    border: 2px solid var(--sage);
+    margin-top: 2px;
+  }
+
+  /* ======================== EVENT CARDS (Structured) ======================== */
+  .event-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+  }
+
+  .event-card {
+    padding: 2rem;
+    background: rgba(245,240,232,0.06);
+    border: 1px solid rgba(245,240,232,0.15);
+    position: relative;
+  }
+
+  .event-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(90deg, var(--rust), var(--rust-light));
+  }
+
+  .event-card-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    margin-bottom: 1.25rem;
+    background: rgba(181,84,26,0.15);
+    border-radius: 50%;
+    color: var(--rust-light);
+  }
+
+  .event-card-icon svg {
+    width: 26px;
+    height: 26px;
+  }
+
+  .event-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-bottom: 1.25rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid rgba(245,240,232,0.12);
+  }
+
+  .event-card-title {
+    font-family: 'Unbounded', sans-serif;
+    font-size: 1.1rem;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    color: var(--cream);
+    line-height: 1.3;
+  }
+
+  .event-card-date {
+    flex-shrink: 0;
+    font-family: 'Unbounded', sans-serif;
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--warm-black);
+    background: var(--rust-light);
+    padding: 0.4rem 0.75rem;
+    white-space: nowrap;
+  }
+
+  /* Event Meta (Location & Time) */
+  .event-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .event-meta-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    font-size: 0.9rem;
+    color: var(--cream);
+  }
+
+  .event-meta-row svg {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    color: var(--sage);
+    margin-top: 2px;
+  }
+
+  .event-meta-label {
+    font-weight: 500;
+  }
+
+  /* Event Description */
+  .event-card-desc {
+    font-size: 0.95rem;
+    line-height: 1.7;
+    color: var(--khaki);
+    margin-bottom: 0;
+  }
+
+  /* Event Note (optional warning/info) */
+  .event-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.6rem;
+    margin-top: 1.25rem;
+    padding: 0.875rem 1rem;
+    background: rgba(181,84,26,0.12);
+    border-left: 3px solid var(--rust-light);
+    font-size: 0.85rem;
+    color: var(--cream);
+  }
+
+  .event-note svg {
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+    color: var(--rust-light);
+    margin-top: 1px;
+  }
+
+  /* Time schedule breakdown */
+  .event-schedule {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.5rem;
+    margin-top: 0.25rem;
+  }
+
+  .event-schedule-item {
+    font-size: 0.85rem;
+    color: var(--khaki);
+  }
+
+  .event-schedule-item strong {
+    color: var(--cream);
+    font-weight: 600;
+  }
+
+  /* Responsive */
+  @media (max-width: 480px) {
+    .event-card {
+      padding: 1.5rem;
+    }
+
+    .event-card-header {
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .event-card-date {
+      align-self: flex-start;
+    }
+
+    .event-schedule {
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+  }
+
+  /* ======================== INFO CARDS (Simple) ======================== */
+  .info-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+  }
+
+  .info-card {
+    padding: 2rem;
+    background: rgba(245,240,232,0.06);
+    border: 1px solid rgba(245,240,232,0.1);
+    position: relative;
+  }
+
+  .info-card-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    margin-bottom: 1rem;
+    color: var(--rust-light);
+  }
+
+  .info-card-icon svg {
+    width: 32px;
+    height: 32px;
+  }
+
+  .info-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 0.8rem;
+    color: var(--cream);
+  }
+
+  .info-card p {
+    font-size: 0.95rem;
+    line-height: 1.75;
+    color: var(--khaki);
+  }
+
+  /* ======================== RULES ======================== */
+  .rules-list {
+    counter-reset: rules;
+    margin-top: 2rem;
+  }
+
+  .rule-item {
+    counter-increment: rules;
+    display: flex;
+    align-items: flex-start;
+    gap: 1.5rem;
+    padding: 1.5rem 0;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+  }
+
+  .rule-item::before {
+    content: counter(rules, decimal-leading-zero);
+    font-family: 'Unbounded', sans-serif;
+    font-size: 1.8rem;
+    color: var(--rust-light);
+    flex-shrink: 0;
+    line-height: 1;
+    margin-top: 0.1rem;
+  }
+
+  .rule-text {
+    font-size: 0.95rem;
+    line-height: 1.7;
+    color: rgba(255,255,255,0.8);
+  }
+
+  .rule-text strong {
+    color: var(--cream);
+    font-weight: 600;
+  }
+
+  /* ======================== EMERGENCY BANNER ======================== */
+  .emergency-banner {
+    background: var(--deep-wine);
+    padding: 2rem;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 1.5rem;
+    align-items: center;
+    margin-top: 3rem;
+    border-radius: 4px;
+  }
+
+  .emergency-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--cream);
+  }
+
+  .emergency-icon svg {
+    width: 48px;
+    height: 48px;
+  }
+
+  .emergency-content h3 {
+    font-family: 'Unbounded', sans-serif;
+    font-size: 1.5rem;
+    letter-spacing: 0.05em;
+    color: var(--cream);
+    margin-bottom: 0.5rem;
+  }
+
+  .emergency-content p {
+    font-size: 0.9rem;
+    color: rgba(245,240,232,0.8);
+    line-height: 1.7;
+  }
+
+  /* ======================== FOOTER ======================== */
+  .footer {
+    background: var(--warm-black);
+    padding: 4rem 3rem;
+    text-align: center;
+    border-top: 1px solid rgba(245,240,232,0.06);
+  }
+
+  .footer-logo-link {
+    display: inline-block;
+    margin-bottom: 1.5rem;
+  }
+
+  .footer-logo {
+    height: 50px;
+    width: auto;
+    opacity: 0.9;
+    transition: opacity 0.3s;
+  }
+
+  .footer-logo-link:hover .footer-logo {
+    opacity: 1;
+  }
+
+  .footer-brand {
+    font-family: 'Unbounded', sans-serif;
+    font-size: 2rem;
+    letter-spacing: 0.05em;
+    color: var(--cream);
+    margin-bottom: 0.5rem;
+  }
+
+  .footer-sub {
+    font-size: 0.7rem;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    color: var(--stone);
+    margin-bottom: 2rem;
+  }
+
+  .footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+  }
+
+  .footer-links a {
+    font-size: 0.75rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--khaki);
+    text-decoration: none;
+    transition: color 0.3s;
+  }
+
+  .footer-links a:hover { color: var(--rust-light); }
+
+  .footer-copy {
+    font-size: 0.7rem;
+    color: var(--stone);
+    margin-top: 2rem;
+    opacity: 0.5;
+  }
+
+  /* Utility Buttons (Print/Bookmark) */
+  .footer-utility-buttons {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    margin-top: 2rem;
+    flex-wrap: wrap;
+  }
+
+  .utility-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1.25rem;
+    background: transparent;
+    border: 1px solid var(--stone);
+    color: var(--khaki);
+    font-family: 'Geist', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 500;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+
+  .utility-btn:hover {
+    background: var(--rust);
+    border-color: var(--rust);
+    color: var(--cream);
+  }
+
+  .utility-btn svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  .footer-utility-hint {
+    font-size: 0.7rem;
+    color: var(--stone);
+    margin-top: 0.75rem;
+    opacity: 0.6;
+    text-align: center;
+  }
+
+  /* Print Styles */
+  @media print {
+    body::after { display: none; } /* Remove grain overlay */
+    .toc-wrapper { display: none; }
+    .hero { min-height: auto; padding: 2rem; }
+    .footer-utility-buttons { display: none; }
+    .footer-utility-hint { display: none; }
+    .section { padding: 2rem 1.5rem; page-break-inside: avoid; }
+    .sponsor-showcase { page-break-inside: avoid; }
+    .route-stop { page-break-inside: avoid; }
+    .info-card { page-break-inside: avoid; }
+    .event-card { page-break-inside: avoid; }
+    a { text-decoration: none; }
+  }
+
+  /* ======================== DIVIDER ======================== */
+  .divider {
+    height: 80px;
+    background: var(--cream);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .divider::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: repeating-linear-gradient(
+      90deg,
+      transparent,
+      transparent 40px,
+      rgba(42,42,40,0.03) 40px,
+      rgba(42,42,40,0.03) 41px
+    );
+  }
+
+  .divider-symbol {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-family: 'Unbounded', sans-serif;
+    font-size: 0.8rem;
+    letter-spacing: 0.4em;
+    color: var(--stone);
+    opacity: 0.4;
+  }
+
+  /* ======================== ANIMATIONS ======================== */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+  }
+
+  .fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* ======================== RESPONSIVE - TABLET ======================== */
+  @media (max-width: 768px) {
+    .hero {
+      padding: 3rem 1.5rem;
+      min-height: auto;
+      justify-content: flex-start;
+    }
+    .section { padding: 4rem 1.5rem; }
+    .toc { padding: 0 1rem; }
+    .two-col { grid-template-columns: 1fr; gap: 2rem; }
+    .hero-meta { flex-wrap: wrap; gap: 1.5rem; }
+    .compass { width: 50px; height: 50px; top: 1.5rem; right: 1.5rem; }
+    .elevation-container { padding: 1.5rem; }
+
+    .route-timeline {
+      padding-left: 2rem;
+    }
+
+    .route-stop::before {
+      left: -2rem;
+      width: 10px;
+      height: 10px;
+      transform: translateX(-4px);
+    }
+
+    .route-name {
+      font-size: 1.25rem;
+    }
+
+    .info-card {
+      padding: 1.5rem;
+    }
+
+    .emergency-banner {
+      grid-template-columns: 1fr;
+      text-align: center;
+      gap: 1rem;
+    }
+
+    .emergency-icon svg {
+      width: 40px;
+      height: 40px;
+    }
+
+    .rule-item {
+      gap: 1rem;
+    }
+
+    .rule-item::before {
+      font-size: 1.5rem;
+    }
+  }
+
+  /* ======================== RESPONSIVE - MOBILE ======================== */
+  @media (max-width: 480px) {
+    .hero {
+      padding: 3rem 1.25rem 2.5rem;
+      min-height: auto; /* Remove fixed height - content flows naturally */
+      justify-content: flex-start; /* Content starts from top */
+    }
+
+    .hero-label {
+      font-size: 0.8rem; /* Increased from 0.65rem */
+      letter-spacing: 0.2em;
+      margin-bottom: 1rem;
+    }
+
+    .hero-logo {
+      height: clamp(60px, 18vw, 100px);
+      margin-bottom: 1rem;
+    }
+
+    .hero-edition {
+      font-size: clamp(1.1rem, 4.5vw, 1.5rem); /* Slightly larger */
+    }
+
+    .hero-edition em {
+      font-size: 1em;
+    }
+
+    .hero-title em {
+      font-size: 0.6em;
+      margin-top: 0.3em;
+    }
+
+    .hero-subtitle {
+      font-size: 1.05rem; /* Increased from 0.9rem */
+      margin-top: 1rem;
+      line-height: 1.7;
+    }
+
+    .hero-meta {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      margin-top: 2rem;
+      padding-top: 1.5rem;
+    }
+
+    .hero-meta-label {
+      font-size: 0.75rem; /* Increased from 0.6rem */
+    }
+
+    .hero-meta-value {
+      font-size: 1.4rem;
+    }
+
+    .compass {
+      width: 40px;
+      height: 40px;
+      top: 1rem;
+      right: 1rem;
+    }
+
+    .section {
+      padding: 3rem 1.25rem;
+    }
+
+    .section-label {
+      font-size: 0.8rem; /* Increased from 0.65rem */
+      letter-spacing: 0.3em;
+    }
+
+    .section-title {
+      font-size: clamp(1.75rem, 8vw, 2.5rem);
+      margin-bottom: 1.5rem;
+    }
+
+    .section-text {
+      font-size: 1.1rem; /* Increased for mobile readability */
+      line-height: 1.8;
+    }
+
+    .toc {
+      padding: 0 0.75rem;
+    }
+
+    .toc a {
+      font-size: 0.75rem; /* Increased from 0.65rem */
+      padding: 1rem 0.8rem;
+      letter-spacing: 0.12em;
+    }
+
+    /* Route Timeline - Mobile Optimized */
+    .route-timeline {
+      padding-left: 1.5rem;
+    }
+
+    .route-timeline::before {
+      width: 2px;
+    }
+
+    .route-stop {
+      margin-bottom: 2rem;
+      padding-bottom: 2rem;
+    }
+
+    .route-stop::before {
+      left: -1.5rem;
+      width: 8px;
+      height: 8px;
+      transform: translateX(-3px);
+      box-shadow: 0 0 0 3px var(--cream);
+    }
+
+    .route-km {
+      font-size: 0.85rem; /* Increased */
+    }
+
+    .route-name {
+      font-size: 1.2rem;
+      line-height: 1.3;
+    }
+
+    .route-desc {
+      font-size: 1rem; /* Increased from 0.85rem */
+    }
+
+    /* Stats Grid - Mobile */
+    .stats-grid {
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      margin-top: 2rem;
+    }
+
+    .stat-card {
+      padding: 1.25rem 1rem;
+    }
+
+    .stat-number {
+      font-size: 2rem;
+    }
+
+    .stat-unit {
+      font-size: 0.7rem; /* Increased from 0.55rem */
+      letter-spacing: 0.15em;
+    }
+
+    .stat-label {
+      font-size: 0.85rem; /* Increased from 0.7rem */
+      margin-top: 0.3rem;
+    }
+
+    /* Elevation Profile - Mobile */
+    .elevation-container {
+      padding: 1.25rem;
+      margin-top: 2rem;
+    }
+
+    .elevation-svg {
+      height: 150px;
+    }
+
+    .elevation-labels {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.5rem;
+      text-align: center;
+      margin-top: 0.75rem;
+    }
+
+    .elevation-label {
+      font-size: 0.7rem; /* Increased from 0.55rem */
+      letter-spacing: 0.08em;
+    }
+
+    .elevation-label:nth-child(4),
+    .elevation-label:nth-child(5) {
+      grid-column: span 1;
+    }
+
+    /* Hide some labels on very small screens */
+    .elevation-labels .elevation-label:nth-child(2),
+    .elevation-labels .elevation-label:nth-child(4) {
+      display: none;
+    }
+
+    /* RWGPS Embed - Mobile */
+    .rwgps-section {
+      margin-top: 2rem;
+    }
+
+    .rwgps-header {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .rwgps-title {
+      font-size: 1.1rem;
+    }
+
+    .rwgps-embed-container iframe {
+      height: 350px;
+    }
+
+    .rwgps-actions {
+      flex-direction: column;
+    }
+
+    .rwgps-btn {
+      justify-content: center;
+      padding: 0.85rem 1.25rem;
+      font-size: 0.85rem; /* Increased from 0.7rem */
+    }
+
+    /* Checklist - Mobile */
+    .checklist-grid {
+      grid-template-columns: 1fr;
+      gap: 2rem;
+    }
+
+    .checklist-group h3 {
+      font-size: 1.1rem;
+      margin-bottom: 1rem;
+      padding-bottom: 0.6rem;
+    }
+
+    .checklist-item {
+      font-size: 1rem; /* Increased from 0.85rem */
+      padding: 0.6rem 0;
+      gap: 0.75rem;
+    }
+
+    .checklist-box {
+      width: 16px;
+      height: 16px;
+    }
+
+    /* Info Cards - Mobile */
+    .info-cards {
+      grid-template-columns: 1fr;
+      gap: 1rem;
+    }
+
+    .info-card {
+      padding: 1.25rem;
+    }
+
+    .info-card-icon {
+      font-size: 1.5rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .info-card h3 {
+      font-size: 1rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .info-card p {
+      font-size: 0.95rem; /* Increased from 0.8rem */
+      line-height: 1.65;
+    }
+
+    /* Rules - Mobile */
+    .rules-list {
+      margin-top: 1.5rem;
+    }
+
+    .rule-item {
+      padding: 1.25rem 0;
+      gap: 0.75rem;
+      flex-direction: row;
+      align-items: flex-start;
+    }
+
+    .rule-item::before {
+      font-size: 1.3rem;
+      min-width: 2rem;
+    }
+
+    .rule-text {
+      font-size: 1rem; /* Increased from 0.85rem */
+      line-height: 1.65;
+    }
+
+    /* Emergency Banner - Mobile */
+    .emergency-banner {
+      padding: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    .emergency-icon svg {
+      width: 36px;
+      height: 36px;
+    }
+
+    .emergency-content h3 {
+      font-size: 1.25rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .emergency-content p {
+      font-size: 0.95rem; /* Increased from 0.8rem */
+      line-height: 1.65;
+    }
+
+    /* Footer - Mobile */
+    .footer {
+      padding: 3rem 1.25rem;
+    }
+
+    .footer-logo {
+      height: 40px;
+    }
+
+    .footer-brand {
+      font-size: 1.3rem;
+    }
+
+    .footer-sub {
+      font-size: 0.75rem; /* Increased from 0.6rem */
+      margin-bottom: 1.5rem;
+    }
+
+    .footer-links {
+      gap: 1rem 1.5rem;
+    }
+
+    .footer-links a {
+      font-size: 0.8rem; /* Increased from 0.65rem */
+    }
+
+    .footer-copy {
+      font-size: 0.75rem; /* Increased from 0.6rem */
+      margin-top: 1.5rem;
+    }
+
+    /* Divider - Mobile */
+    .divider {
+      height: 50px;
+    }
+
+    .divider-symbol {
+      font-size: 0.7rem;
+      letter-spacing: 0.3em;
+    }
+  }
+
+  /* ======================== VERY SMALL SCREENS ======================== */
+  @media (max-width: 360px) {
+    .hero { padding: 2rem 1rem 1.5rem; }
+    .section { padding: 2.5rem 1rem; }
+
+    .hero-title {
+      font-size: 2.2rem;
+    }
+
+    .hero-meta {
+      grid-template-columns: 1fr 1fr;
+      gap: 0.75rem;
+    }
+
+    .stats-grid {
+      gap: 0.75rem;
+    }
+
+    .stat-card {
+      padding: 1rem 0.75rem;
+    }
+
+    .stat-number {
+      font-size: 1.75rem;
+    }
+  }
+
+  /* ======================== LANDSCAPE MOBILE ======================== */
+  @media (max-width: 812px) and (orientation: landscape) {
+    .hero {
+      min-height: auto;
+      padding: 2rem 2rem 3rem;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: nowrap;
+      gap: 2rem;
+    }
+  }
+
+  /* ======================== DARK MODE SUPPORT ======================== */
+  @media (prefers-color-scheme: dark) {
+    /* Already dark themed, but could add tweaks here */
+  }
+
+  /* ======================== REDUCED MOTION ======================== */
+  @media (prefers-reduced-motion: reduce) {
+    .fade-in {
+      opacity: 1;
+      transform: none;
+      transition: none;
+    }
+
+    .compass {
+      animation: none;
+    }
+
+    * {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+
+  /* ======================== ACCOMMODATION TABLE ======================== */
+  .accommodation-table {
+    width: 100%;
+    margin-top: 2rem;
+    border-collapse: collapse;
+    font-size: 0.85rem;
+  }
+
+  .accommodation-table th,
+  .accommodation-table td {
+    padding: 1rem;
+    text-align: left;
+    border-bottom: 1px solid rgba(42,42,40,0.1);
+  }
+
+  .accommodation-table th {
+    font-family: 'Geist', sans-serif;
+    font-weight: 600;
+    font-size: 0.7rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--stone);
+    background: var(--cream-dark);
+  }
+
+  .accommodation-table td {
+    color: var(--charcoal);
+  }
+
+  .accommodation-table a {
+    color: var(--rust);
+    text-decoration: none;
+  }
+
+  .accommodation-table a:hover {
+    text-decoration: underline;
+  }
+
+  .hotel-rating {
+    color: var(--rust);
+    font-size: 0.8rem;
+  }
+
+  /* Mobile table */
+  @media (max-width: 768px) {
+    .accommodation-table {
+      font-size: 0.75rem;
+    }
+
+    .accommodation-table th,
+    .accommodation-table td {
+      padding: 0.75rem 0.5rem;
+    }
+
+    .accommodation-table th:nth-child(3),
+    .accommodation-table td:nth-child(3) {
+      display: none;
+    }
+  }
+
+  /* ======================== SPONSOR SHOWCASE ======================== */
+  .sponsors-intro {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 3rem;
+    padding: 0 2rem;
+  }
+
+  .sponsor-showcase {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 70vh;
+    overflow: hidden;
+  }
+
+  .sponsor-showcase.reverse {
+    direction: rtl;
+  }
+
+  .sponsor-showcase.reverse > * {
+    direction: ltr;
+  }
+
+  .sponsor-image {
+    position: relative;
+    overflow: hidden;
+    min-height: 400px;
+    background-size: cover;
+    background-position: center;
+  }
+
+  .sponsor-image::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(42,42,40,0.1) 0%, rgba(42,42,40,0.3) 100%);
+  }
+
+  .sponsor-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .sponsor-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: clamp(2.5rem, 6vw, 5rem);
+  }
+
+  .sponsor-label {
+    display: inline-block;
+    font-size: 0.65rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    padding: 0.4rem 0.8rem;
+    margin-bottom: 1.5rem;
+    width: fit-content;
+  }
+
+  .sponsor-logo {
+    max-width: 180px;
+    max-height: 60px;
+    margin-bottom: 1.5rem;
+    object-fit: contain;
+  }
+
+  .sponsor-name {
+    font-family: 'Unbounded', sans-serif;
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+    margin-bottom: 1.25rem;
+  }
+
+  .sponsor-tagline {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 1.15rem;
+    margin-bottom: 1.5rem;
+    opacity: 0.85;
+  }
+
+  .sponsor-desc {
+    font-size: 1.05rem;
+    line-height: 1.7;
+    margin-bottom: 2rem;
+    max-width: 500px;
+  }
+
+  .sponsor-discount {
+    background: rgba(0,0,0,0.08);
+    padding: 1.5rem 2rem;
+    margin-bottom: 2rem;
+    border-left: 4px solid currentColor;
+  }
+
+  .sponsor-discount-label {
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    margin-bottom: 0.5rem;
+    opacity: 0.7;
+  }
+
+  .sponsor-discount-code {
+    font-family: 'Unbounded', sans-serif;
+    font-size: 1.4rem;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+  }
+
+  .sponsor-discount-note {
+    font-size: 0.85rem;
+    margin-top: 0.5rem;
+    opacity: 0.7;
+  }
+
+  .sponsor-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    text-decoration: none;
+    padding: 1rem 2rem;
+    border: 2px solid currentColor;
+    transition: all 0.3s ease;
+    width: fit-content;
+  }
+
+  .sponsor-cta:hover {
+    background: currentColor;
+  }
+
+  .sponsor-cta svg {
+    width: 18px;
+    height: 18px;
+    transition: transform 0.3s ease;
+  }
+
+  .sponsor-cta:hover svg {
+    transform: translateX(4px);
+  }
+
+  /* Sponsor Color Themes */
+  .sponsor-showcase-dark {
+    background: var(--warm-black);
+    color: var(--cream);
+  }
+
+  .sponsor-showcase-dark .sponsor-label {
+    background: var(--rust);
+    color: var(--cream);
+  }
+
+  .sponsor-showcase-dark .sponsor-cta:hover {
+    color: var(--warm-black);
+  }
+
+  .sponsor-showcase-light {
+    background: var(--cream);
+    color: var(--charcoal);
+  }
+
+  .sponsor-showcase-light .sponsor-label {
+    background: var(--charcoal);
+    color: var(--cream);
+  }
+
+  .sponsor-showcase-light .sponsor-cta:hover {
+    color: var(--cream);
+  }
+
+  .sponsor-showcase-sage {
+    background: var(--sage);
+    color: var(--warm-black);
+  }
+
+  .sponsor-showcase-sage .sponsor-label {
+    background: var(--forest);
+    color: var(--cream);
+  }
+
+  .sponsor-showcase-sage .sponsor-cta:hover {
+    color: var(--cream);
+  }
+
+  .sponsor-showcase-rust {
+    background: var(--rust);
+    color: var(--cream);
+  }
+
+  .sponsor-showcase-rust .sponsor-label {
+    background: var(--cream);
+    color: var(--rust);
+  }
+
+  .sponsor-showcase-rust .sponsor-cta:hover {
+    color: var(--rust);
+  }
+
+  .sponsor-showcase-forest {
+    background: var(--forest);
+    color: var(--cream);
+  }
+
+  .sponsor-showcase-forest .sponsor-label {
+    background: var(--sage);
+    color: var(--forest);
+  }
+
+  .sponsor-showcase-forest .sponsor-cta:hover {
+    color: var(--forest);
+  }
+
+  /* Responsive Sponsor Showcase */
+  @media (max-width: 900px) {
+    .sponsor-showcase {
+      grid-template-columns: 1fr;
+      min-height: auto;
+    }
+
+    .sponsor-showcase.reverse {
+      direction: ltr;
+    }
+
+    .sponsor-image {
+      min-height: 300px;
+      order: -1;
+    }
+
+    .sponsor-content {
+      padding: 3rem 2rem;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .sponsor-image {
+      min-height: 220px;
+    }
+
+    .sponsor-content {
+      padding: 2rem 1.5rem;
+    }
+
+    .sponsor-discount {
+      padding: 1rem 1.25rem;
+    }
+
+    .sponsor-cta {
+      padding: 0.875rem 1.5rem;
+      font-size: 0.75rem;
+    }
+  }
+
+  /* ======================== MINI TOURS ======================== */
+  .tours-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+  }
+
+  .tour-card {
+    background: rgba(245,240,232,0.06);
+    border: 1px solid rgba(245,240,232,0.1);
+    padding: 2rem;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .tour-card::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--rust), var(--sage));
+  }
+
+  .tour-type {
+    font-size: 0.6rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--rust-light);
+    margin-bottom: 0.5rem;
+  }
+
+  .tour-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--cream);
+    margin-bottom: 0.75rem;
+  }
+
+  .tour-desc {
+    font-size: 0.85rem;
+    color: var(--khaki);
+    line-height: 1.7;
+  }
+
+  .tour-stats {
+    display: flex;
+    gap: 1.5rem;
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(245,240,232,0.1);
+  }
+
+  .tour-stat {
+    font-size: 0.7rem;
+    color: var(--stone);
+  }
+
+  .tour-stat strong {
+    display: block;
+    font-family: 'Unbounded', sans-serif;
+    font-size: 1.1rem;
+    color: var(--cream);
+    letter-spacing: 0.05em;
+  }
+
+  /* ======================== PHRASES TABLE ======================== */
+  .phrases-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+  }
+
+  .phrase-group h3 {
+    font-family: 'Unbounded', sans-serif;
+    font-size: 1.2rem;
+    letter-spacing: 0.08em;
+    color: var(--cream);
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid var(--rust);
+  }
+
+  .phrase-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.6rem 0;
+    border-bottom: 1px solid rgba(245,240,232,0.08);
+    font-size: 0.85rem;
+  }
+
+  .phrase-en {
+    color: var(--khaki);
+  }
+
+  .phrase-local {
+    color: var(--cream);
+    font-style: italic;
+    text-align: right;
+  }
+
+  /* ======================== FESTIVAL BANNER ======================== */
+  .festival-banner {
+    background: linear-gradient(135deg, var(--deep-wine) 0%, #4A1F2B 100%);
+    padding: 2.5rem;
+    margin-top: 3rem;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .festival-banner::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 200px;
+    height: 200px;
+    background: radial-gradient(circle, rgba(181,84,26,0.3) 0%, transparent 70%);
+  }
+
+  .festival-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--rust-light);
+    margin-bottom: 1rem;
+  }
+
+  .festival-icon svg {
+    width: 48px;
+    height: 48px;
+  }
+
+  .festival-title {
+    font-family: 'Unbounded', sans-serif;
+    font-size: 1.8rem;
+    letter-spacing: 0.05em;
+    color: var(--cream);
+    margin-bottom: 0.5rem;
+  }
+
+  .festival-subtitle {
+    font-size: 0.75rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--rust-light);
+    margin-bottom: 1rem;
+  }
+
+  .festival-desc {
+    font-size: 0.95rem;
+    color: rgba(245,240,232,0.85);
+    line-height: 1.7;
+    max-width: 600px;
+  }
+
+  .festival-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 1.5rem;
+    padding: 0.8rem 1.5rem;
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--cream);
+    background: var(--rust);
+    text-decoration: none;
+    transition: background 0.3s;
+  }
+
+  .festival-link:hover {
+    background: var(--rust-light);
+  }
+
+  /* ======================== HOSTEL HIGHLIGHT ======================== */
+  .hostel-highlight {
+    background: linear-gradient(135deg, var(--sage) 0%, var(--forest) 100%);
+    padding: 2rem;
+    margin-top: 2rem;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 1.5rem;
+    align-items: center;
+  }
+
+  .hostel-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--cream);
+  }
+
+  .hostel-icon svg {
+    width: 48px;
+    height: 48px;
+  }
+
+  .hostel-content h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--cream);
+    margin-bottom: 0.3rem;
+  }
+
+  .hostel-content p {
+    font-size: 0.85rem;
+    color: rgba(245,240,232,0.85);
+    line-height: 1.6;
+  }
+
+  .hostel-content a {
+    color: var(--sand);
+  }
+
+  @media (max-width: 480px) {
+    .hostel-highlight {
+      grid-template-columns: 1fr;
+      text-align: center;
+    }
+
+    .festival-banner {
+      padding: 1.5rem;
+    }
+
+    .festival-title {
+      font-size: 1.5rem;
+    }
+
+    .sponsor-card {
+      padding: 1.5rem;
+    }
+
+    .tours-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .phrases-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  /* ======================== BREAKFAST SPOTS ======================== */
+  .breakfast-list {
+    margin-top: 1.5rem;
+  }
+
+  .breakfast-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 1rem 0;
+    border-bottom: 1px solid rgba(42,42,40,0.08);
+  }
+
+  .breakfast-time {
+    flex-shrink: 0;
+    font-family: 'Unbounded', sans-serif;
+    font-size: 1rem;
+    color: var(--rust);
+    min-width: 60px;
+  }
+
+  .breakfast-info h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--charcoal);
+    margin-bottom: 0.2rem;
+  }
+
+  .breakfast-info p {
+    font-size: 0.8rem;
+    color: var(--stone);
+  }
+
+  /* ======================== PRINT STYLES ======================== */
+  @media print {
+    .hero { min-height: auto; padding: 2rem; }
+    .toc-wrapper { display: none; }
+    .section { padding: 2rem; page-break-inside: avoid; }
+    .fade-in { opacity: 1; transform: none; }
+    body::after { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ==================== HERO ==================== -->
+<section class="hero">
+  <div class="hero-topo"></div>
+
+  <svg class="compass" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="50" cy="50" r="48" stroke="#F5F0E8" stroke-width="0.5"/>
+    <circle cx="50" cy="50" r="35" stroke="#F5F0E8" stroke-width="0.3"/>
+    <line x1="50" y1="5" x2="50" y2="95" stroke="#F5F0E8" stroke-width="0.3"/>
+    <line x1="5" y1="50" x2="95" y2="50" stroke="#F5F0E8" stroke-width="0.3"/>
+    <polygon points="50,8 46,22 54,22" fill="#B5541A"/>
+    <polygon points="50,92 46,78 54,78" fill="#F5F0E8" fill-opacity="0.3"/>
+    <text x="50" y="6" font-family="Unbounded, sans-serif" font-size="5" fill="#F5F0E8" text-anchor="middle" opacity="0.6">N</text>
+  </svg>
+
+  <div class="hero-content">
+    <div class="hero-label">Bike Adventure Series presents</div>
+    <img src="https://bo.thegrandescape.cc/wp-content/uploads/2025/07/tge-logo.png" alt="The Grand Escape" class="hero-logo">
+    <h1 class="hero-edition">
+      <em>Italy / Slovenia</em>
+      <span>Participant Guide 2026</span>
+    </h1>
+    <p class="hero-subtitle">
+      From Udine to the Julian Alps, through the emerald Soča Valley and the magic of Lake Bled. Your essential guide to this road bikepacking adventure.
+    </p>
+    <div class="hero-meta">
+      <div class="hero-meta-item">
+        <span class="hero-meta-label">Distance</span>
+        <span class="hero-meta-value">~550 km</span>
+      </div>
+      <div class="hero-meta-item">
+        <span class="hero-meta-label">Elevation</span>
+        <span class="hero-meta-value">~7,000 m</span>
+      </div>
+      <div class="hero-meta-item">
+        <span class="hero-meta-label">Terrain</span>
+        <span class="hero-meta-value">100% Tarmac</span>
+      </div>
+      <div class="hero-meta-item">
+        <span class="hero-meta-label">Start</span>
+        <span class="hero-meta-value">20 June 2026</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== NAV ==================== -->
+<div class="toc-wrapper" id="tocWrapper">
+  <nav class="toc" id="tocNav">
+    <a href="#overview">Overview</a>
+    <a href="#route">Route</a>
+    <a href="#terrain">Terrain</a>
+    <a href="#checkpoints">Logistics</a>
+    <a href="#gear">Gear</a>
+    <a href="#safety">Safety</a>
+    <a href="#slovenia">Tips</a>
+    <a href="#accommodation">Stay</a>
+    <a href="#sponsors">Partners</a>
+    <a href="#mini-tours">Explore</a>
+    <a href="#phrases">Phrases</a>
+    <a href="#rules">Rules</a>
+  </nav>
+</div>
+
+<!-- ==================== OVERVIEW ==================== -->
+<section id="overview" class="section">
+  <div class="section-inner fade-in">
+    <span class="section-label">01 — Welcome</span>
+    <div class="two-col">
+      <div>
+        <h2 class="section-title">In the Green<br>Heart of Europe</h2>
+        <p class="section-text">
+          The Grand Escape is a series of road bikepacking events on the most beautiful roads in Europe. A community of cyclists devoted to the experience, not the competition. The roads, towns, and landscapes you will traverse are part of our history, our heart.
+        </p>
+        <p class="section-text" style="margin-top:1.2rem;">
+          Italy and Slovenia are nations rich in history, culture, and breathtaking landscapes. As you cross their territories, you will perceive the magic and uniqueness that distinguish them. It's an adventure, an opportunity to immerse yourself in new landscapes, discover new cultures, and push your limits.
+        </p>
+      </div>
+      <div>
+        <p class="section-text">
+          <strong style="color:var(--charcoal);">No race, no fixed time.</strong> Ride at your own pace. Explore the land. Escape from the everyday. There is no time limit to complete the route. Grand adventure, no stress. No rankings, no distractions: ride on your own terms.
+        </p>
+        <p class="section-text" style="margin-top:1.2rem;">
+          <strong style="color:var(--charcoal);">Unsupported means:</strong> You, your bike and the adventure ahead. No support vehicles or organization staff will be ready to intervene along the route. Navigate independently, organize your meals and accommodation, and manage any repairs to your bike. This spirit of self-sufficiency allows you to experience the event at your own pace.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== DIVIDER ==================== -->
+<div class="divider"><span class="divider-symbol">◆ ◆ ◆</span></div>
+
+<!-- ==================== ROUTE ==================== -->
+<section id="route" class="section">
+  <div class="section-inner fade-in">
+    <span class="section-label">02 — Route Highlights</span>
+    <h2 class="section-title">Key Waypoints</h2>
+    <p class="section-text" style="margin-bottom:3rem;">
+      The route unfolds through Italy and Slovenia's most beautiful landscapes. From the wild Tagliamento river to the Julian Alps, from Lake Bled to the emerald Soča Valley — each section brings a different character.
+    </p>
+
+    <div class="route-timeline">
+      <div class="route-stop">
+        <div class="route-km">Start & Finish</div>
+        <div class="route-name">Udine — Friuli Venezia Giulia</div>
+        <div class="route-desc">
+          Located in the heart of Friuli Venezia Giulia, Udine is a perfect blend of ancient and modern. Don't miss Via Mercato Vecchio, Piazza San Giacomo, and the Castle with its breathtaking views. Try the Frico, a traditional cheese and potato dish!
+        </div>
+      </div>
+      <div class="route-stop">
+        <div class="route-km">Wild River</div>
+        <div class="route-name">Tagliamento — Europe's Last Wild River</div>
+        <div class="route-desc">
+          The Tagliamento's gravel bed and winding meanders witness a still unspoilt and wild nature. Feel the ancient and pure energy of this watercourse, which has been making its way through the land for millennia.
+        </div>
+      </div>
+      <div class="route-stop">
+        <div class="route-km">Nature Reserve</div>
+        <div class="route-name">Cornino Lake — Griffon Reserve</div>
+        <div class="route-desc">
+          Located in the Griffon Nature Reserve, Lake Cornino is a pearl set in the mountains. This crystal clear body of water, surrounded by lush forests, offers breathtaking views and the chance to spot griffon vultures circling above.
+        </div>
+      </div>
+      <div class="route-stop">
+        <div class="route-km">High Point — 1,611m</div>
+        <div class="route-name">Vršič Pass — 50 Hairpin Bends</div>
+        <div class="route-desc">
+          The highest paved Alpine pass in Slovenia. Count no fewer than 50 hairpin bends, each offering a spectacular view of the Julian Alps. Originally built for military purposes during WWI, reaching the top offers breathtaking views.
+        </div>
+      </div>
+      <div class="route-stop">
+        <div class="route-km">National Park</div>
+        <div class="route-name">Triglav — Julian Alps</div>
+        <div class="route-desc">
+          Slovenia's largest nature reserve, named after Mount Triglav (2,864m), the highest peak and national symbol. Admire majestic peaks, lush forests, crystal-clear springs and picturesque Alpine lakes.
+        </div>
+      </div>
+      <div class="route-stop">
+        <div class="route-km">Iconic Lake</div>
+        <div class="route-name">Lake Bled — Fairy Tale Beauty</div>
+        <div class="route-desc">
+          Slovenia's most precious jewel with its small island and historic Church of the Assumption. Admire Bled Castle perched on a cliff, and don't miss the famous 'kremšnita' cake — a local delicacy that completes the Bled experience.
+        </div>
+      </div>
+      <div class="route-stop">
+        <div class="route-km">Capital City</div>
+        <div class="route-name">Ljubljana — The Dragon City</div>
+        <div class="route-desc">
+          The capital of Slovenia with the river Ljubljanica flowing through it, the famous Dragon Bridge, elegant Baroque architecture, and the Castle offering panoramic views. A place where history and contemporary culture meet and merge.
+        </div>
+      </div>
+      <div class="route-stop">
+        <div class="route-km">Emerald Waters</div>
+        <div class="route-name">Soča Valley — Crystal Blue River</div>
+        <div class="route-desc">
+          The crystal blue waters of the Soča River meander through deep gorges and green pastures. The quiet roads that criss-cross it are an invitation to lose yourself in the beauty of these places, breathing in the pure air.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== TERRAIN / STATS ==================== -->
+<section id="terrain" class="section section-dark">
+  <div class="section-inner fade-in">
+    <span class="section-label">03 — Terrain & Elevation</span>
+    <h2 class="section-title">Know Your Ground</h2>
+    <p class="section-text">
+      The route is entirely on tarmac — experience the best cycleways in Europe and traffic-free backroads. We have carefully selected the safest back roads for you, avoiding the busiest routes. Your road bike is all you need.
+    </p>
+
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-number">~550</div>
+        <div class="stat-unit">Kilometers</div>
+        <div class="stat-label">Total distance</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number">~7,000</div>
+        <div class="stat-unit">Meters</div>
+        <div class="stat-label">Total elevation gain</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number">60%</div>
+        <div class="stat-unit">Cycle Paths</div>
+        <div class="stat-label">Traffic-free routes</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number">1,611</div>
+        <div class="stat-unit">Max Elevation</div>
+        <div class="stat-label">Vršič Pass (m)</div>
+      </div>
+    </div>
+
+    <!-- ELEVATION PROFILE -->
+    <div class="elevation-container">
+      <svg class="elevation-svg" viewBox="0 0 1000 200" preserveAspectRatio="none">
+        <defs>
+          <linearGradient id="elevGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#6B7B5E" stop-opacity="0.5"/>
+            <stop offset="100%" stop-color="#6B7B5E" stop-opacity="0.02"/>
+          </linearGradient>
+        </defs>
+        <!-- Grid lines -->
+        <line x1="0" y1="50" x2="1000" y2="50" stroke="#F5F0E8" stroke-opacity="0.05" stroke-width="0.5"/>
+        <line x1="0" y1="100" x2="1000" y2="100" stroke="#F5F0E8" stroke-opacity="0.05" stroke-width="0.5"/>
+        <line x1="0" y1="150" x2="1000" y2="150" stroke="#F5F0E8" stroke-opacity="0.05" stroke-width="0.5"/>
+
+        <!-- Elevation fill -->
+        <path d="M0,180 C50,175 80,170 120,155 C160,140 200,120 260,90 C300,72 330,55 360,38 C380,28 400,25 430,30 C460,38 500,65 540,80 C580,95 620,105 660,95 C700,82 730,70 760,78 C800,90 840,110 880,130 C920,148 960,165 1000,175 L1000,200 L0,200 Z" fill="url(#elevGrad)"/>
+
+        <!-- Elevation line -->
+        <path d="M0,180 C50,175 80,170 120,155 C160,140 200,120 260,90 C300,72 330,55 360,38 C380,28 400,25 430,30 C460,38 500,65 540,80 C580,95 620,105 660,95 C700,82 730,70 760,78 C800,90 840,110 880,130 C920,148 960,165 1000,175" fill="none" stroke="#B5541A" stroke-width="2"/>
+
+        <!-- Peak marker -->
+        <circle cx="400" cy="25" r="4" fill="#B5541A"/>
+        <text x="400" y="16" font-family="DM Sans, sans-serif" font-size="9" fill="#F5F0E8" text-anchor="middle" opacity="0.6">1,611m</text>
+      </svg>
+
+      <div class="elevation-labels">
+        <span class="elevation-label">Udine — 113m</span>
+        <span class="elevation-label">Vršič — 1,611m</span>
+        <span class="elevation-label">Bled — 475m</span>
+        <span class="elevation-label">Ljubljana — 295m</span>
+        <span class="elevation-label">Udine — 113m</span>
+      </div>
+    </div>
+
+    <!-- RIDEWITHGPS INTERACTIVE ROUTE -->
+    <div class="rwgps-section">
+      <div class="rwgps-header">
+        <span class="rwgps-title">Interactive Route Map</span>
+        <span class="rwgps-badge">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+          </svg>
+          Powered by RideWithGPS
+        </span>
+      </div>
+
+      <div class="rwgps-embed-container">
+        <!--
+          ╔══════════════════════════════════════════════════════════════════╗
+          ║  RIDEWITHGPS EMBED - ISTRUZIONI                                  ║
+          ╠══════════════════════════════════════════════════════════════════╣
+          ║  1. Vai su ridewithgps.com e apri la tua route                   ║
+          ║  2. Clicca "Embed" nelle opzioni di condivisione                 ║
+          ║  3. Copia l'URL dell'iframe e sostituisci ROUTE_ID sotto         ║
+          ║  4. Opzioni embed disponibili:                                   ║
+          ║     - &sampleGraph=true  → mostra profilo altimetrico            ║
+          ║     - &showPhotos=true   → mostra foto sulla mappa               ║
+          ║     - &privacyMode=true  → nasconde dati sensibili               ║
+          ╚══════════════════════════════════════════════════════════════════╝
+        -->
+        <iframe
+          src="https://ridewithgps.com/embeds?type=route&id=ROUTE_ID&sampleGraph=true"
+          scrolling="no"
+          allowfullscreen>
+        </iframe>
+      </div>
+
+      <div class="rwgps-actions">
+        <!-- Sostituisci ROUTE_ID con l'ID reale della tua route -->
+        <a href="https://ridewithgps.com/routes/ROUTE_ID" target="_blank" rel="noopener" class="rwgps-btn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+            <polyline points="15 3 21 3 21 9"/>
+            <line x1="10" y1="14" x2="21" y2="3"/>
+          </svg>
+          View Full Route
+        </a>
+        <a href="https://ridewithgps.com/routes/ROUTE_ID/export" target="_blank" rel="noopener" class="rwgps-btn rwgps-btn-secondary">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="7 10 12 15 17 10"/>
+            <line x1="12" y1="15" x2="12" y2="3"/>
+          </svg>
+          Download GPX
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== LOGISTICS ==================== -->
+<section id="checkpoints" class="section section-sage">
+  <div class="section-inner fade-in">
+    <span class="section-label">04 — Logistics</span>
+    <h2 class="section-title">Event Schedule &<br>Key Info</h2>
+    <p class="section-text" style="margin-bottom:2rem;">
+      Everything you need to know about the event schedule, package collection, and start procedure. Please arrive in Udine on June 19th for the package distribution.
+    </p>
+
+    <!-- PRIMARY EVENTS (Structured) -->
+    <div class="event-cards">
+      <div class="event-card">
+        <span class="event-card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg>
+        </span>
+        <div class="event-card-header">
+          <span class="event-card-title">Package Collection</span>
+          <span class="event-card-date">19 June</span>
+        </div>
+        <div class="event-meta">
+          <div class="event-meta-row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 11.8-8 11.8z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span class="event-meta-label">Parco Moretti, Udine</span>
+          </div>
+          <div class="event-meta-row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            <span class="event-meta-label">17:30 — 21:30</span>
+          </div>
+        </div>
+        <p class="event-card-desc">
+          Meet the other participants, share a drink, and collect your event package. Yes, we'll wait for you a little bit!
+        </p>
+      </div>
+
+      <div class="event-card">
+        <span class="event-card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+        </span>
+        <div class="event-card-header">
+          <span class="event-card-title">Event Start</span>
+          <span class="event-card-date">20 June</span>
+        </div>
+        <div class="event-meta">
+          <div class="event-meta-row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 11.8-8 11.8z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span class="event-meta-label">Piazza della Libertà, Udine</span>
+          </div>
+          <div class="event-meta-row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            <div class="event-schedule">
+              <span class="event-schedule-item"><strong>07:30</strong> meet up</span>
+              <span class="event-schedule-item"><strong>07:45</strong> briefing</span>
+              <span class="event-schedule-item"><strong>08:00</strong> start</span>
+            </div>
+          </div>
+        </div>
+        <p class="event-card-desc">
+          All participants will start together as a group. Arrive on time to join the pre-ride briefing where we'll cover last-minute updates and safety reminders.
+        </p>
+        <div class="event-note">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>
+          <span>The center of Udine is closed to cars — arrive directly by bike.</span>
+        </div>
+      </div>
+
+      <div class="event-card">
+        <span class="event-card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" x2="4" y1="22" y2="15"/></svg>
+        </span>
+        <div class="event-card-header">
+          <span class="event-card-title">Finish Line</span>
+          <span class="event-card-date">21–24 June</span>
+        </div>
+        <div class="event-meta">
+          <div class="event-meta-row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 11.8-8 11.8z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span class="event-meta-label">Piazza della Libertà, Udine</span>
+          </div>
+          <div class="event-meta-row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            <span class="event-meta-label">Arrival varies by pace — Finisher packages available until June 24 at 20:00</span>
+          </div>
+        </div>
+        <p class="event-card-desc">
+          Return to the same piazza where it all started. No official finish ceremony — but tag @thegrandescape_cc when you arrive and we'll celebrate your achievement! Our team will be at the finish point with your finisher package until June 24 at 20:00.
+        </p>
+      </div>
+    </div>
+
+    <!-- SECONDARY INFO -->
+    <div class="info-cards" style="margin-top:1.5rem;">
+      <div class="info-card">
+        <span class="info-card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 11.8-8 11.8z"/><circle cx="12" cy="10" r="3"/></svg></span>
+        <h3>Live Tracking — WHIP</h3>
+        <p>Download the WHIP LIVE app. A live tracking page will be active on <a href="https://thegrandescape.cc" target="_blank" style="color:var(--rust-light);">thegrandescape.cc</a> to share with friends and family. Live tracking will remain active until June 28. We'll update this information with the code you'll need.</p>
+      </div>
+      <div class="info-card">
+        <span class="info-card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg></span>
+        <h3>Parking in Udine</h3>
+        <p>White-striped car parks are free, blue-striped are paid. Closest to start: Piazza Primo Maggio, Tribunale, Magrini, Venerio, Moretti. Ask your hotel about leaving your car.</p>
+      </div>
+      <div class="info-card">
+        <span class="info-card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></span>
+        <h3>Communications</h3>
+        <p>All updates via email from <a href="mailto:info@thegrandescape.cc" style="color:var(--rust-light);">info@thegrandescape.cc</a> — save this address to avoid spam folder. Follow @thegrandescape_cc on Instagram for real-time updates.</p>
+      </div>
+      <div class="info-card">
+        <span class="info-card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg></span>
+        <h3>Getting to Udine — By Plane</h3>
+        <p>The nearest airports are Trieste (TRS, ~40 km), Venice Marco Polo (VCE, ~120 km), Venice Treviso (TSF, ~110 km), and Ljubljana (LJU, ~130 km). From all airports, you can reach Udine by train, bus, or rental car. Trieste is the closest and most convenient, with frequent train connections to Udine (~1 hour).</p>
+      </div>
+      <div class="info-card">
+        <span class="info-card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></svg></span>
+        <h3>Getting to Udine — By Car</h3>
+        <p>Udine is well connected via the A23 motorway (from Austria) and the A4 motorway (from Venice/Milan or Trieste/Slovenia). The city center is a ZTL (limited traffic zone), so park outside and cycle in. See the Parking box above for options.</p>
+      </div>
+      <div class="info-card">
+        <span class="info-card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" x2="4" y1="22" y2="15"/></svg></span>
+        <h3>Getting to Udine — By Train + Bike</h3>
+        <p>Italian trains accept bikes — look for the bike symbol when booking on <a href="https://trenitalia.com" target="_blank" style="color:var(--rust-light);">trenitalia.com</a> or <a href="https://italotreno.it" target="_blank" style="color:var(--rust-light);">italotreno.it</a>. Regional trains are the easiest for bike transport (no reservation needed). Udine station is centrally located, just 10 minutes by bike from Piazza Libertà. From Austria or Slovenia, check ÖBB and Slovenian Railways for cross-border services.</p>
+      </div>
+      <div class="info-card">
+        <span class="info-card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.91 8.84 8.56 2.23a1.93 1.93 0 0 0-1.81 0L3.1 4.13a2.12 2.12 0 0 0-.05 3.69l12.22 6.93a2 2 0 0 0 1.94 0L21 12.51a2.12 2.12 0 0 0-.09-3.67z"/><path d="m3.09 8.84 12.35-6.61a1.93 1.93 0 0 1 1.81 0l3.65 1.9a2.12 2.12 0 0 1 .1 3.69L8.73 14.75a2 2 0 0 1-1.94 0L3 12.51a2.12 2.12 0 0 1 .09-3.67z"/><line x1="12" x2="12" y1="22" y2="13"/><path d="M20 13.5v3.37a2.06 2.06 0 0 1-1.11 1.83l-6 3.08a1.93 1.93 0 0 1-1.78 0l-6-3.08A2.06 2.06 0 0 1 4 16.87V13.5"/></svg></span>
+        <h3>Luggage Storage (Bike Box & Bags)</h3>
+        <p>Travelling light during the event but arrived with extra luggage or a bike box? The easiest solution is to ask your hotel in Udine — most hotels are happy to store your bags and bike box while you ride. Just confirm with them when booking. If you need an alternative, there are luggage lockers at Udine train station.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== GEAR ==================== -->
+<section id="gear" class="section">
+  <div class="section-inner fade-in">
+    <span class="section-label">05 — Essential Gear</span>
+    <h2 class="section-title">Pack Smart,<br>Ride Light</h2>
+    <p class="section-text" style="margin-bottom:2rem;">
+      The equipment needed is the same as a long normal ride. By the Road Code, mandatory items are non-negotiable. In June it will generally be warm — a summer kit is your best choice. However, mountain weather can be unpredictable, so always check the forecast and make sure you have rain gear with you (see Clothing list below).
+    </p>
+
+    <div class="checklist-grid">
+      <div class="checklist-group">
+        <h3>Mandatory by Law</h3>
+        <div class="checklist-item"><div class="checklist-box"></div><span>Helmet (always worn while riding)</span></div>
+        <div class="checklist-item"><div class="checklist-box"></div><span>Front and rear lights (you'll pass through several tunnels on the Alpe Adria section — most are well lit, but keep your lights on)</span></div>
+        <div class="checklist-item"><div class="checklist-box"></div><span>Reflective gilet</span></div>
+        <div class="checklist-item"><div class="checklist-box"></div><span>Bell</span></div>
+      </div>
+
+      <div class="checklist-group">
+        <h3>Bike Equipment</h3>
+        <div class="checklist-item"><div class="checklist-box"></div><span>Bike multitool</span></div>
+        <div class="checklist-item"><div class="checklist-box"></div><span>Tyre levers</span></div>
+        <div class="checklist-item"><div class="checklist-box"></div><span>2 spare tubes (even with tubeless)</span></div>
+        <div class="checklist-item"><div class="checklist-box"></div><span>Chain lubricant</span></div>
+        <div class="checklist-item"><div class="checklist-box"></div><span>Phone charger & powerbank</span></div>
+        <div class="checklist-item"><div class="checklist-box"></div><span>Cables (phone, lights, GPS)</span></div>
+      </div>
+
+      <div class="checklist-group">
+        <h3>Clothing (Summer Kit)</h3>
+        <div class="checklist-item"><div class="checklist-box"></div><span>2 bike shorts or bibs</span></div>
+        <div class="checklist-item"><div class="checklist-box"></div><span>2 cycling jerseys</span></div>
+        <div class="checklist-item"><div class="checklist-box"></div><span>1 pair cycling gloves</span></div>
+        <div class="checklist-item"><div class="checklist-box"></div><span>2 pair cycling socks</span></div>
+        <div class="checklist-item"><div class="checklist-box"></div><span>1 rain jacket (just in case)</span></div>
+        <div class="checklist-item"><div class="checklist-box"></div><span>1 gilet or wind breaker</span></div>
+        <div class="checklist-item"><div class="checklist-box"></div><span>2 cotton shirts (for the night)</span></div>
+        <div class="checklist-item"><div class="checklist-box"></div><span>1 flip-flops or sandals</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== SAFETY ==================== -->
+<section id="safety" class="section section-dark">
+  <div class="section-inner fade-in">
+    <span class="section-label">06 — Safety</span>
+    <h2 class="section-title">Your Safety,<br>Your Responsibility</h2>
+    <p class="section-text">
+      The Grand Escape is designed with participant safety as its top priority. Remember, this is not a race. Avoid taking unnecessary risks. Do not insist on cycling if you feel excessively tired. Do your best not to ride alone and offer help to anyone in difficulty.
+    </p>
+
+    <div class="info-cards">
+      <div class="info-card">
+        <span class="info-card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+        <h3>Emergency Numbers</h3>
+        <p>In case of emergency, call <strong>112</strong> — the European emergency number. It works in both Italy and Slovenia and connects you to police, ambulance, or fire services.</p>
+      </div>
+      <div class="info-card">
+        <span class="info-card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></span>
+        <h3>Night Riding</h3>
+        <p>It is not recommended to cycle at night, for safety reasons. And there is another good reason: the route is extraordinarily beautiful, cycling at night would mean missing so many landscapes!</p>
+      </div>
+      <div class="info-card">
+        <span class="info-card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" x2="9" y1="12" y2="12"/></svg></span>
+        <h3>Route Deviations</h3>
+        <p>We have selected the safest back roads. We strongly advise against opting for main roads as shortcuts. It is up to you to decide whether to deviate if you feel it is safer or necessary.</p>
+      </div>
+    </div>
+
+    <div class="emergency-banner">
+      <div class="emergency-icon"><svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg></div>
+      <div class="emergency-content">
+        <h3>Important Notes</h3>
+        <p>Always wear a helmet and make sure it is properly fastened. Do not upload the GPX file on Komoot, but directly on your GPS unit. Remember that it is OK to deviate from the route to reach accommodations, but don't cut unless it's the only solution left.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== TIPS ==================== -->
+<section id="slovenia" class="section">
+  <div class="section-inner fade-in">
+    <span class="section-label">07 — Practical Tips</span>
+    <h2 class="section-title">Food, Sleep<br>& Resupply</h2>
+    <div class="two-col">
+      <div>
+        <p class="section-text">
+          <strong style="color:var(--charcoal);">Where to Eat —</strong> You don't have to bring a whole kitchen with you. On the route you'll find plenty of restaurants, shops and cafés. Bring something easy to carry (dried fruits, chocolates, energy bars) and snack while riding.
+        </p>
+        <p class="section-text" style="margin-top:1.5rem;">
+          <strong style="color:var(--charcoal);">Water —</strong> Available in all Italian towns, especially squares, churches, and cemeteries. In Slovenia distributed similarly. The water from taps in toilets and bars is drinkable. Just ask at a café or use public fountains.
+        </p>
+        <p class="section-text" style="margin-top:1.5rem;">
+          <strong style="color:var(--charcoal);">Shop Hours —</strong> In Slovenia, almost all shops are closed on Sundays, except in tourist cities. Remember that you may not find supermarkets open on Saturday afternoons in small towns.
+        </p>
+        <p class="section-text" style="margin-top:1.5rem;">
+          <strong style="color:var(--charcoal);">Currency & Payments —</strong> Good news: Slovenia uses the Euro, so no currency exchange needed. Card payments are widely accepted, but we recommend keeping some cash with you — smaller shops, mountain huts, and rural cafés may not have POS terminals.
+        </p>
+      </div>
+      <div>
+        <p class="section-text">
+          <strong style="color:var(--charcoal);">Where to Sleep —</strong> Three options: (1) Plan everything in advance on Booking.com, AirBnB or Google Maps. (2) Book on the spot — at midday you'll have a sense of where you'll arrive. (3) Tent and bivy if you're adventurous.
+        </p>
+        <p class="section-text" style="margin-top:1.5rem;">
+          <strong style="color:var(--charcoal);">Wild Camping —</strong> Officially forbidden in Slovenia, but tolerated if you are not in sight. Leave the place exactly as you found it, without any sign of your stay. Leave no trace!
+        </p>
+        <p class="section-text" style="margin-top:1.5rem;">
+          <strong style="color:var(--charcoal);">Local Food to Try —</strong> In Udine try Frico (cheese and potato dish). In Bled don't miss the famous 'kremšnita' cake. Look for "gostilna" (traditional inn) in every village for hearty Slovenian cuisine.
+        </p>
+        <p class="section-text" style="margin-top:1.5rem;">
+          <strong style="color:var(--charcoal);">Mobile Coverage —</strong> EU roaming is technically free, but fair-use limits apply — check with your provider before the trip. Mobile coverage can be patchy in mountain valleys (especially around Vršič and the Soča Valley). We recommend getting a temporary eSIM for peace of mind, and always download offline maps before you start.
+        </p>
+      </div>
+    </div>
+
+    <!-- BREAKFAST SPOTS UDINE -->
+    <div style="margin-top: 3rem;">
+      <h3 style="font-family: 'Unbounded', sans-serif; font-size: 1.5rem; letter-spacing: 0.05em; color: var(--charcoal); margin-bottom: 0.5rem;">Early Breakfast in Udine</h3>
+      <p class="section-text" style="margin-bottom: 1rem;">Need coffee before the 08:00 start? These spots open early:</p>
+      <div class="breakfast-list">
+        <div class="breakfast-item">
+          <span class="breakfast-time">6:00</span>
+          <div class="breakfast-info">
+            <h4>Bar Beltrame</h4>
+            <p>Via Mercato Vecchio, 2 — Classic Italian bar, fresh pastries</p>
+          </div>
+        </div>
+        <div class="breakfast-item">
+          <span class="breakfast-time">7:00</span>
+          <div class="breakfast-info">
+            <h4>Veve Bar</h4>
+            <p>Piazza Matteotti — Near the start, good espresso and brioche</p>
+          </div>
+        </div>
+        <div class="breakfast-item">
+          <span class="breakfast-time">7:00</span>
+          <div class="breakfast-info">
+            <h4>Caffè Contarena</h4>
+            <p>Via Cavour — Historic café, excellent cappuccino</p>
+          </div>
+        </div>
+        <div class="breakfast-item">
+          <span class="breakfast-time">7:00</span>
+          <div class="breakfast-info">
+            <h4>Bar al Duomo</h4>
+            <p>Piazza Duomo — Walking distance from Piazza Libertà</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== ACCOMMODATION ==================== -->
+<section id="accommodation" class="section">
+  <div class="section-inner fade-in">
+    <span class="section-label">08 — Where to Stay</span>
+    <h2 class="section-title">Accommodation<br>in Udine</h2>
+    <p class="section-text" style="margin-bottom:1.5rem;">
+      Arriving the day before? Here are recommended hotels in Udine, all within walking distance of the start. Book early — June is busy season!
+    </p>
+
+    <div style="overflow-x: auto;">
+      <table class="accommodation-table">
+        <thead>
+          <tr>
+            <th>Hotel</th>
+            <th>Rating</th>
+            <th>Contact</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><a href="https://ladimoret.it/" target="_blank">Hotel La di Moret</a></td>
+            <td><span class="hotel-rating">★★★★</span></td>
+            <td>+39 0432 545096</td>
+          </tr>
+          <tr>
+            <td><a href="https://www.ambassadorpalacehotel.it" target="_blank">Hotel Ambassador</a></td>
+            <td><span class="hotel-rating">★★★★</span></td>
+            <td>+39 0432 503777</td>
+          </tr>
+          <tr>
+            <td><a href="https://www.hotelastoria.udine.it" target="_blank">Hotel Astoria</a></td>
+            <td><span class="hotel-rating">★★★★</span></td>
+            <td>+39 0432 505091</td>
+          </tr>
+          <tr>
+            <td><a href="https://www.hotelcontinental-ud.it" target="_blank">Hotel Continental</a></td>
+            <td><span class="hotel-rating">★★★★</span></td>
+            <td>+39 0432 46969</td>
+          </tr>
+          <tr>
+            <td><a href="https://www.suiteinn.it" target="_blank">Hotel Suite Inn</a></td>
+            <td><span class="hotel-rating">★★★</span></td>
+            <td>+39 0432 501683</td>
+          </tr>
+          <tr>
+            <td><a href="https://www.hotelallegria.it" target="_blank">Hotel Allegria</a></td>
+            <td><span class="hotel-rating">★★★</span></td>
+            <td>+39 0432 201116</td>
+          </tr>
+          <tr>
+            <td><a href="https://www.cristallohotel.com" target="_blank">Hotel Cristallo</a></td>
+            <td><span class="hotel-rating">★★★</span></td>
+            <td>+39 0432 501919</td>
+          </tr>
+          <tr>
+            <td><a href="https://www.hotelclocchiattinext.it" target="_blank">Hotel Clocchiatti Next</a></td>
+            <td><span class="hotel-rating">★★★</span></td>
+            <td>+39 0432 505047</td>
+          </tr>
+          <tr>
+            <td><a href="https://www.hotelfriuli.udine.it" target="_blank">Hotel Friuli</a></td>
+            <td><span class="hotel-rating">★★★</span></td>
+            <td>+39 0432 234351</td>
+          </tr>
+          <tr>
+            <td><a href="https://www.hotelvecchiotram.com" target="_blank">Hotel Al Vecchio Tram</a></td>
+            <td><span class="hotel-rating">★★★</span></td>
+            <td>+39 0432 507169</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- HOSTEL SOČA ROCKS -->
+    <div class="hostel-highlight">
+      <div class="hostel-icon"><svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 3 4 8 5-5 5 15H2L8 3z"/></svg></div>
+      <div class="hostel-content">
+        <h4>Hostel Soča Rocks — Cyclist Friendly</h4>
+        <p>
+          Located in Bovec in the heart of the Soča Valley, this hostel is perfect for an overnight stop mid-route. Bike storage, gear drying, affordable dorms, and stunning mountain views. A favorite among TGE riders!
+          <a href="https://soca-rocks.com" target="_blank" rel="noopener">soca-rocks.com</a>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== SPONSORS ==================== -->
+<section id="sponsors" class="section section-sage">
+  <div class="section-inner fade-in sponsors-intro">
+    <span class="section-label">09 — Partners & Discounts</span>
+    <h2 class="section-title">Our Supporters</h2>
+    <p class="section-text">
+      The Grand Escape is made possible by these amazing partners. They're offering exclusive discounts and support to all participants.
+    </p>
+  </div>
+</section>
+
+<!-- SPORTLER -->
+<div class="sponsor-showcase sponsor-showcase-dark fade-in">
+  <div class="sponsor-image" style="background-image: url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80');">
+  </div>
+  <div class="sponsor-content">
+    <span class="sponsor-label">Retail Partner</span>
+    <h3 class="sponsor-name">Sportler</h3>
+    <p class="sponsor-tagline">The Alps' leading outdoor retailer</p>
+    <p class="sponsor-desc">
+      With over 50 stores across Northern Italy and a comprehensive online shop, Sportler is your one-stop destination for all cycling and outdoor gear. From last-minute components to complete bikepacking setups, their expert staff speaks the language of adventure.
+    </p>
+    <div class="sponsor-discount">
+      <div class="sponsor-discount-label">Coming Soon</div>
+      <div class="sponsor-discount-note">Look out for a special surprise in the coming weeks</div>
+    </div>
+    <a href="https://www.sportler.com" target="_blank" rel="noopener" class="sponsor-cta">
+      Shop Now
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+    </a>
+  </div>
+</div>
+
+<!-- MISS GRAPE -->
+<div class="sponsor-showcase sponsor-showcase-light reverse fade-in">
+  <div class="sponsor-image" style="background-image: url('https://images.unsplash.com/photo-1571068316344-75bc76f77890?w=800&q=80');">
+  </div>
+  <div class="sponsor-content">
+    <span class="sponsor-label">Bags & Gear</span>
+    <h3 class="sponsor-name">Miss Grape</h3>
+    <p class="sponsor-tagline">Premium bikepacking bags, made in Italy</p>
+    <p class="sponsor-desc">
+      Born from the passion of Italian cyclists, Miss Grape crafts some of the finest bikepacking bags in the world. Every stitch, every seam is designed for durability and function. From ultralight top tube bags to expedition-ready saddle packs, their gear has crossed continents.
+    </p>
+    <div class="sponsor-discount">
+      <div class="sponsor-discount-label">Coming Soon</div>
+      <div class="sponsor-discount-note">Exclusive discount coming soon</div>
+    </div>
+    <a href="https://www.missgrape.com" target="_blank" rel="noopener" class="sponsor-cta">
+      Explore Collection
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+    </a>
+  </div>
+</div>
+
+<!-- RH+ -->
+<div class="sponsor-showcase sponsor-showcase-forest fade-in">
+  <div class="sponsor-image" style="background-image: url('https://images.unsplash.com/photo-1530143311094-34d807799e8f?w=800&q=80');">
+  </div>
+  <div class="sponsor-content">
+    <span class="sponsor-label">Apparel & Nutrition</span>
+    <h3 class="sponsor-name">RH+</h3>
+    <p class="sponsor-tagline">Performance cycling apparel from Italy</p>
+    <p class="sponsor-desc">
+      RH+ combines Italian design excellence with cutting-edge performance technology. Their cycling apparel is engineered for long days in the saddle, while their nutrition line keeps you fueled from start to finish. When comfort meets performance, every kilometer feels better.
+    </p>
+    <a href="https://www.rh.it" target="_blank" rel="noopener" class="sponsor-cta">
+      Discover RH+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+    </a>
+  </div>
+</div>
+
+<!-- VITTORIA -->
+<div class="sponsor-showcase sponsor-showcase-rust reverse fade-in">
+  <div class="sponsor-image" style="background-image: url('https://images.unsplash.com/photo-1485965120184-e220f721d03e?w=800&q=80');">
+  </div>
+  <div class="sponsor-content">
+    <span class="sponsor-label">Tyres</span>
+    <h3 class="sponsor-name">Vittoria</h3>
+    <p class="sponsor-tagline">World-class tyres since 1953</p>
+    <p class="sponsor-desc">
+      From the cobblestones of Paris-Roubaix to the mountain passes of the Dolomites, Vittoria tyres have carried champions to victory for over 70 years. Their Graphene compound technology delivers unmatched grip and durability. For 550 km through Italy and Slovenia, trust the rubber that's been proven on the world's toughest roads.
+    </p>
+    <div class="sponsor-discount">
+      <div class="sponsor-discount-label">Coming Soon</div>
+      <div class="sponsor-discount-note">Exclusive discount coming soon</div>
+    </div>
+    <a href="https://www.vittoria.com" target="_blank" rel="noopener" class="sponsor-cta">
+      Find Your Tyres
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+    </a>
+  </div>
+</div>
+
+<!-- RIDE WITH GPS -->
+<div class="sponsor-showcase sponsor-showcase-sage fade-in">
+  <div class="sponsor-image" style="background-image: url('https://images.unsplash.com/photo-1551524559-8af4e6624178?w=800&q=80');">
+  </div>
+  <div class="sponsor-content">
+    <span class="sponsor-label">Navigation Partner</span>
+    <h3 class="sponsor-name">Ride with GPS</h3>
+    <p class="sponsor-tagline">Your route, your way</p>
+    <p class="sponsor-desc">
+      Ride with GPS is the official route platform for The Grand Escape. Their cyclist-focused tools make it easy to plan, navigate, and share your adventure. Download the official GPX, follow turn-by-turn navigation, and discover off-route points of interest. Because getting lost should be optional. Premium features available for Bike Adventure Series events.
+    </p>
+    <div class="sponsor-discount">
+      <div class="sponsor-discount-label">Coming Soon</div>
+      <div class="sponsor-discount-note">A special discount for you coming soon</div>
+    </div>
+    <a href="https://ridewithgps.com" target="_blank" rel="noopener" class="sponsor-cta">
+      Create Your Account Now
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+    </a>
+  </div>
+</div>
+
+<!-- ==================== MINI TOURS ==================== -->
+<section id="mini-tours" class="section section-dark">
+  <div class="section-inner fade-in">
+    <span class="section-label">10 — Explore More</span>
+    <h2 class="section-title">Mini Tours for You or Your Family and Friends</h2>
+    <p class="section-text" style="margin-bottom:2rem;">
+      Arrived early or have time after the event? These shorter rides showcase the best of the region. Perfect for warming up your legs, extending your adventure, or for people waiting for you!
+    </p>
+
+    <div class="tours-grid">
+      <div class="tour-card">
+        <div class="tour-type">Pre-Event Ride</div>
+        <div class="tour-name">Collio Wine Route</div>
+        <p class="tour-desc">
+          Gentle hills through the famous wine region between Italy and Slovenia. Rolling vineyards, small villages, and plenty of spots to taste local Friulano and Ribolla Gialla wines. Best enjoyed slowly.
+        </p>
+        <div class="tour-stats">
+          <div class="tour-stat"><strong>65 km</strong> Distance</div>
+          <div class="tour-stat"><strong>850 m</strong> Elevation</div>
+          <div class="tour-stat"><strong>3-4 h</strong> Duration</div>
+        </div>
+      </div>
+
+      <div class="tour-card">
+        <div class="tour-type">Pre-Event Ride</div>
+        <div class="tour-name">Natisone Valleys Loop</div>
+        <p class="tour-desc">
+          Explore the hidden valleys east of Udine where Italian and Slovenian cultures blend. Quiet roads, medieval villages, and the crystal-clear Natisone River. A taste of what's to come.
+        </p>
+        <div class="tour-stats">
+          <div class="tour-stat"><strong>80 km</strong> Distance</div>
+          <div class="tour-stat"><strong>1,200 m</strong> Elevation</div>
+          <div class="tour-stat"><strong>4-5 h</strong> Duration</div>
+        </div>
+      </div>
+
+      <div class="tour-card">
+        <div class="tour-type">Post-Event Extension</div>
+        <div class="tour-name">Trieste & Karst</div>
+        <p class="tour-desc">
+          Continue south to Trieste, the elegant port city on the Adriatic. Climb the dramatic Karst plateau with its white limestone landscape and panoramic views over the sea. End with seafood and Malvasia wine.
+        </p>
+        <div class="tour-stats">
+          <div class="tour-stat"><strong>110 km</strong> Distance</div>
+          <div class="tour-stat"><strong>1,500 m</strong> Elevation</div>
+          <div class="tour-stat"><strong>5-6 h</strong> Duration</div>
+        </div>
+      </div>
+
+      <div class="tour-card">
+        <div class="tour-type">Post-Event Extension</div>
+        <div class="tour-name">Grado Beach Recovery</div>
+        <p class="tour-desc">
+          Flat ride to the Adriatic lagoon for some well-deserved recovery. Grado's sandy beaches and Roman ruins make for a relaxing finale. Cycle paths through the lagoon nature reserve.
+        </p>
+        <div class="tour-stats">
+          <div class="tour-stat"><strong>45 km</strong> Distance</div>
+          <div class="tour-stat"><strong>50 m</strong> Elevation</div>
+          <div class="tour-stat"><strong>2-3 h</strong> Duration</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== PHRASES ==================== -->
+<section id="phrases" class="section section-rust">
+  <div class="section-inner fade-in">
+    <span class="section-label">11 — Language</span>
+    <h2 class="section-title">Essential Phrases</h2>
+    <p class="section-text" style="margin-bottom:2rem;">
+      A few words go a long way. You'll pass through Italian, Slovenian, and Friulian-speaking areas. Here are the basics that will make your interactions warmer.
+    </p>
+
+    <div class="phrases-grid">
+      <div class="phrase-group">
+        <h3>Italian</h3>
+        <div class="phrase-item">
+          <span class="phrase-en">Hello / Goodbye</span>
+          <span class="phrase-local">Ciao</span>
+        </div>
+        <div class="phrase-item">
+          <span class="phrase-en">Good morning</span>
+          <span class="phrase-local">Buongiorno</span>
+        </div>
+        <div class="phrase-item">
+          <span class="phrase-en">Thank you</span>
+          <span class="phrase-local">Grazie</span>
+        </div>
+        <div class="phrase-item">
+          <span class="phrase-en">Water, please</span>
+          <span class="phrase-local">Acqua, per favore</span>
+        </div>
+        <div class="phrase-item">
+          <span class="phrase-en">Where is...?</span>
+          <span class="phrase-local">Dov'è...?</span>
+        </div>
+        <div class="phrase-item">
+          <span class="phrase-en">The bill, please</span>
+          <span class="phrase-local">Il conto, per favore</span>
+        </div>
+      </div>
+
+      <div class="phrase-group">
+        <h3>Slovenian</h3>
+        <div class="phrase-item">
+          <span class="phrase-en">Hello</span>
+          <span class="phrase-local">Zdravo / Živijo</span>
+        </div>
+        <div class="phrase-item">
+          <span class="phrase-en">Good day</span>
+          <span class="phrase-local">Dober dan</span>
+        </div>
+        <div class="phrase-item">
+          <span class="phrase-en">Thank you</span>
+          <span class="phrase-local">Hvala</span>
+        </div>
+        <div class="phrase-item">
+          <span class="phrase-en">Water, please</span>
+          <span class="phrase-local">Vodo, prosim</span>
+        </div>
+        <div class="phrase-item">
+          <span class="phrase-en">Where is...?</span>
+          <span class="phrase-local">Kje je...?</span>
+        </div>
+        <div class="phrase-item">
+          <span class="phrase-en">The bill, please</span>
+          <span class="phrase-local">Račun, prosim</span>
+        </div>
+      </div>
+
+      <div class="phrase-group">
+        <h3>Cycling Essentials</h3>
+        <div class="phrase-item">
+          <span class="phrase-en">Bike shop</span>
+          <span class="phrase-local">Negozio bici / Kolesarska</span>
+        </div>
+        <div class="phrase-item">
+          <span class="phrase-en">Flat tire</span>
+          <span class="phrase-local">Gomma a terra / Pika</span>
+        </div>
+        <div class="phrase-item">
+          <span class="phrase-en">Can I refill water?</span>
+          <span class="phrase-local">Posso riempire?</span>
+        </div>
+        <div class="phrase-item">
+          <span class="phrase-en">Is this the right road?</span>
+          <span class="phrase-local">È la strada giusta?</span>
+        </div>
+        <div class="phrase-item">
+          <span class="phrase-en">Help!</span>
+          <span class="phrase-local">Aiuto! / Na pomoč!</span>
+        </div>
+        <div class="phrase-item">
+          <span class="phrase-en">Cheers!</span>
+          <span class="phrase-local">Cin cin! / Na zdravje!</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== RULES ==================== -->
+<section id="rules" class="section section-dark">
+  <div class="section-inner fade-in">
+    <span class="section-label">12 — Rules & Spirit</span>
+    <h2 class="section-title">The Code</h2>
+    <p class="section-text" style="margin-bottom:1rem;">
+      The Grand Escape is based on values of respect and fairness, both towards other participants and towards our host environment.
+    </p>
+
+    <div class="rules-list">
+      <div class="rule-item">
+        <div class="rule-text"><strong>Unsupported adventure.</strong> No support vehicles or organization staff. Navigate independently, organize your meals and accommodation, manage any repairs. It is you and the road, the landscape, and your adventure.</div>
+      </div>
+      <div class="rule-item">
+        <div class="rule-text"><strong>No race attitude.</strong> There is no time limit to complete the route. Do it at your own pace. No rankings, no distractions: ride on your own terms. Centered on exploring, having fun and connecting with natural and cultural beauty.</div>
+      </div>
+      <div class="rule-item">
+        <div class="rule-text"><strong>Leave no trace.</strong> Do not leave any traces of your passage, such as rubbish or undue marks. If you bivouac, leave the place exactly as you found it. Maintaining respectful and friendly behaviour is essential.</div>
+      </div>
+      <div class="rule-item">
+        <div class="rule-text"><strong>Follow the safest roads.</strong> We have selected the safest back roads, avoiding the busiest routes. We strongly advise against opting for main roads as shortcuts. Rejoin at the exact point you left the route if you detour.</div>
+      </div>
+      <div class="rule-item">
+        <div class="rule-text"><strong>Start procedure.</strong> Maintain a moderate speed when leaving Udine. Use cycle paths and respect safety distances. Beware of traffic, no overtaking. Follow instructions of the traffic police.</div>
+      </div>
+      <div class="rule-item">
+        <div class="rule-text"><strong>Help others.</strong> Do your best not to ride alone and offer help to anyone in difficulty. Report any emergencies to event HQ immediately. We look after each other out there.</div>
+      </div>
+      <div class="rule-item">
+        <div class="rule-text"><strong>Share the love!</strong> Post stories and photos by tagging @thegrandescape_cc and using #thegrandescape. A few weeks after the event, we will email the photos taken by our Media Team.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== FOOTER ==================== -->
+<footer class="footer">
+  <a href="https://bikeadventureseries.com" target="_blank" rel="noopener" class="footer-logo-link">
+    <img src="https://www.bikeadventureseries.com/wp-content/uploads/2023/12/cropped-logo-trasp-bike-adventure-series.png" alt="Bike Adventure Series" class="footer-logo">
+  </a>
+  <div class="footer-brand">The Grand Escape</div>
+  <div class="footer-sub">by Bike Adventure Series</div>
+  <div class="footer-links">
+    <a href="https://thegrandescape.cc" target="_blank">Website</a>
+    <a href="https://instagram.com/thegrandescape_cc" target="_blank">Instagram</a>
+    <a href="mailto:info@thegrandescape.cc">Contact</a>
+    <a href="https://bikeadventureseries.com" target="_blank">BAS Account</a>
+  </div>
+
+  <!-- Utility Buttons for Boomer-friendly access -->
+  <div class="footer-utility-buttons">
+    <button onclick="window.print()" class="utility-btn">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect width="12" height="8" x="6" y="14"/></svg>
+      Save as PDF
+    </button>
+    <button onclick="addBookmark()" class="utility-btn">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
+      Add to Bookmarks
+    </button>
+  </div>
+  <p class="footer-utility-hint">Tip: To save as PDF, click "Save as PDF" and choose "Save as PDF" in the print dialog</p>
+
+  <div class="footer-copy">© 2026 Bike Adventure Series. All rights reserved.</div>
+</footer>
+
+<!-- ==================== SCROLL ANIMATION ==================== -->
+<script>
+  // Intersection Observer for fade-in animations
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+      }
+    });
+  }, { threshold: 0.1 });
+
+  document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+  // Smooth scroll for nav
+  document.querySelectorAll('.toc a').forEach(link => {
+    link.addEventListener('click', e => {
+      e.preventDefault();
+      const target = document.querySelector(link.getAttribute('href'));
+      if (target) {
+        const tocHeight = document.querySelector('.toc-wrapper').offsetHeight;
+        const targetPosition = target.getBoundingClientRect().top + window.pageYOffset - tocHeight;
+        window.scrollTo({ top: targetPosition, behavior: 'smooth' });
+      }
+    });
+  });
+
+  // TOC scroll indicators
+  const tocWrapper = document.getElementById('tocWrapper');
+  const tocNav = document.getElementById('tocNav');
+
+  function updateScrollIndicators() {
+    const scrollLeft = tocNav.scrollLeft;
+    const maxScroll = tocNav.scrollWidth - tocNav.clientWidth;
+
+    tocWrapper.classList.toggle('show-left', scrollLeft > 10);
+    tocWrapper.classList.toggle('show-right', scrollLeft < maxScroll - 10);
+  }
+
+  // Initial check and event listener
+  updateScrollIndicators();
+  tocNav.addEventListener('scroll', updateScrollIndicators);
+  window.addEventListener('resize', updateScrollIndicators);
+
+  // Active nav item highlight on scroll
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('.toc a');
+
+  function highlightNav() {
+    const scrollPos = window.scrollY + 100;
+
+    sections.forEach(section => {
+      const top = section.offsetTop;
+      const height = section.offsetHeight;
+      const id = section.getAttribute('id');
+
+      if (scrollPos >= top && scrollPos < top + height) {
+        navLinks.forEach(link => {
+          link.style.color = '';
+          if (link.getAttribute('href') === `#${id}`) {
+            link.style.color = 'var(--cream)';
+          }
+        });
+      }
+    });
+  }
+
+  window.addEventListener('scroll', highlightNav);
+  highlightNav();
+
+  // Bookmark function
+  function addBookmark() {
+    const pageTitle = document.title;
+    const pageUrl = window.location.href;
+
+    // Check if we're on iOS/iPadOS
+    const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent);
+    const isAndroid = /Android/.test(navigator.userAgent);
+
+    if (isIOS || isAndroid) {
+      // Mobile: show instructions
+      alert('To save this page:\n\n📱 iPhone/iPad: Tap the Share button (square with arrow), then "Add to Home Screen"\n\n📱 Android: Tap the menu (3 dots), then "Add to Home screen"\n\nThis will create an app-like icon for quick access!');
+    } else {
+      // Desktop: try the old bookmark method or show keyboard shortcut
+      try {
+        // This works in older browsers
+        window.external.AddFavorite(pageUrl, pageTitle);
+      } catch (e) {
+        // Modern browsers block this, show keyboard shortcut
+        const isMac = navigator.platform.toUpperCase().indexOf('MAC') >= 0;
+        const shortcut = isMac ? '⌘ + D' : 'Ctrl + D';
+        alert('Press ' + shortcut + ' to bookmark this page!\n\nOr drag this link to your bookmarks bar.');
+      }
+    }
+  }
+</script>
+
+</body>
+</html>
